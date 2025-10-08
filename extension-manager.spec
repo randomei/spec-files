@@ -1,7 +1,7 @@
 %global app_id com.mattjakeman.ExtensionManager
 
 Name:           extension-manager
-Version:        0.6.5
+Version:        0.6.3
 Release:        1%{?dist}
 Summary:        Extension manager for gnome
 
@@ -49,12 +49,6 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{app_id}.meta
 %{_datadir}/icons/hicolor/symbolic/apps/%{app_id}-symbolic.svg
 
 %changelog
-* Fri Oct 3 2025 <mail@umutdemir.me> - 0.6.5-1
-- Update to 0.6.5
-
-* Wed Sep 17 2025 <mail@umutdemir.me> - 0.6.4-1
-- Update to 0.6.4
-
 * Thu Apr 3 2025 <mail@umutdemir.me> - 0.6.3-1
 - Update to 0.6.3
 
