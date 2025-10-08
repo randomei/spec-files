@@ -8,8 +8,6 @@ Summary:        Follow your favorite blogs & news sites
 License:        GPL-3.0-only
 URL:            https://gitlab.com/news-flash/news_flash_gtk
 Source0:        %{url}/-/archive/v.%{version}/news_flash_gtk-v.%{version}.tar.gz
-Source1:        vendor.tar.gz
-Source2:        vendor-config.toml
 
 BuildRequires:  blueprint-compiler
 BuildRequires:  cargo-rpm-macros >= 25
