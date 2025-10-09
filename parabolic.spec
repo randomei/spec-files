@@ -19,6 +19,8 @@ BuildRequires:  bison
 BuildRequires:  sqlcipher
 BuildRequires:  glib2
 BuildRequires:  libsecret
+BuildRequires:  gcc-libs
+BuildRequires:  glibc
 
 %description
 Download web video and audio.
