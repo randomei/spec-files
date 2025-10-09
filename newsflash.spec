@@ -40,6 +40,7 @@ export CARGO_NET_OFFLINE=false
 %cargo_prep
 
 %build
+export CARGO_HOME=$PWD/cargo_home
 export CARGO_NET_GIT_FETCH_WITH_CLI=true
 export CARGO_NET_OFFLINE=false
 %meson
