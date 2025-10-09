@@ -19,8 +19,16 @@ BuildRequires:  bison
 BuildRequires:  sqlcipher
 BuildRequires:  glib2
 BuildRequires:  libsecret
-BuildRequires:  gcc-libs
-BuildRequires:  glibc
+BuildRequires:  perl-FindBin
+BuildRequires:  perl-IPC-Cmd
+BuildRequires:  perl-File-Compare
+BuildRequires:  perl-File-Copy
+BuildRequires:  perl-Time-Piece
+BuildRequires:  autoconf
+BuildRequires:  autoconf-archive
+BuildRequires:  automake
+BuildRequires:  libtool
+BuildRequires:  sqlcipher-devel
 
 %description
 Download web video and audio.
