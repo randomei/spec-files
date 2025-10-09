@@ -16,6 +16,9 @@ BuildRequires:  vcpkg
 BuildRequires:  git
 BuildRequires:  perl
 BuildRequires:  bison
+BuildRequires:  sqlcipher
+BuildRequires:  glib
+BuildRequires:  libsecret
 
 %description
 Download web video and audio.
