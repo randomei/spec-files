@@ -38,6 +38,8 @@ like.
 %cargo_prep
 
 %build
+export CARGO_NET_GIT_FETCH_WITH_CLI=true
+export CARGO_NET_OFFLINE=false
 %meson
 %meson_build
 
