@@ -42,6 +42,7 @@ Download web video and audio.
 
 export VCPKG_ROOT=%{_builddir}/vcpkg
 export VCPKG_DEFAULT_TRIPLET=x64-linux
+export VCPKG_FORCE_SYSTEM_BINARIES=1
 
 if [ ! -d "$VCPKG_ROOT" ]; then
     git clone https://github.com/microsoft/vcpkg.git $VCPKG_ROOT
