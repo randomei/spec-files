@@ -38,10 +38,11 @@ like.
 %cargo_prep
 
 %build
-%cargo_build --release
+%meson
+%meson_build
 
 %install
-%cargo_install
+%meson_install
 %find_lang %{name}
 
 %check
