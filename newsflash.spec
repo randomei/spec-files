@@ -36,6 +36,7 @@ like.
 
 %prep
 %autosetup -n news_flash_gtk-v.%{version} -p1
+export CARGO_NET_OFFLINE=false
 %cargo_prep
 
 %build
