@@ -15,6 +15,7 @@ BuildRequires:  blueprint-compiler
 BuildRequires:  vcpkg
 BuildRequires:  git
 BuildRequires:  perl
+BuildRequires:  bison
 
 %description
 Download web video and audio.
