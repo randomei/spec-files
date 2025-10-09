@@ -14,6 +14,7 @@ BuildRequires:  libxml++-devel
 BuildRequires:  blueprint-compiler
 BuildRequires:  vcpkg
 BuildRequires:  git
+BuildRequires:  perl
 
 %description
 Download web video and audio.
