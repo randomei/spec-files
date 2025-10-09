@@ -35,19 +35,13 @@ like.
 
 %prep
 %autosetup -n news_flash_gtk-v.%{version} -p1 -a1
-%cargo_prep -N
-if [ -f .cargo/config.toml ]; then
-  cat %{SOURCE2} >> .cargo/config.toml
-else
-  cat %{SOURCE2} >> .cargo/config
-fi
+%cargo_prep
 
 %build
-%meson
-%meson_build
+%cargo_build --release
 
 %install
-%meson_install
+%cargo_install
 %find_lang %{name}
 
 %check
