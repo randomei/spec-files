@@ -14,6 +14,7 @@ BuildRequires:  cargo-rpm-macros >= 25
 BuildRequires:  clang-devel
 BuildRequires:  meson
 BuildRequires:  openssl-devel
+BuildRequires:  git
 
 BuildRequires:  desktop-file-utils
 BuildRequires:  gettext
