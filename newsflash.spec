@@ -2,7 +2,7 @@
 
 Name:           newsflash
 Version:        4.1.4
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Follow your favorite blogs & news sites
 
 License:        GPL-3.0-only
