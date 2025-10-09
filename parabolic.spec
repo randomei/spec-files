@@ -40,7 +40,7 @@ Download web video and audio.
 %prep
 %autosetup -n Parabolic-main
 
-export VCPKG_ROOT=%{_builddir}/vcpkg
+export VCPKG_ROOT=%{_builddir}/.local/share/vcpkg
 export VCPKG_DEFAULT_TRIPLET=x64-linux
 export VCPKG_FORCE_SYSTEM_BINARIES=1
 
