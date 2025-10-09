@@ -17,7 +17,7 @@ BuildRequires:  git
 BuildRequires:  perl
 BuildRequires:  bison
 BuildRequires:  sqlcipher
-BuildRequires:  glib
+BuildRequires:  glib2
 BuildRequires:  libsecret
 
 %description
