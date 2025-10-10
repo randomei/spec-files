@@ -41,7 +41,7 @@ Download web video and audio.
 %prep
 %autosetup -n Parabolic-main
 
-export VCPKG_ROOT=%{_builddir}/.local/share/vcpkg
+export VCPKG_ROOT=%{_builddir}/vcpkg
 export VCPKG_DEFAULT_TRIPLET=x64-linux
 
 if [ ! -d "$VCPKG_ROOT" ]; then
@@ -54,7 +54,7 @@ fi
 $VCPKG_ROOT/vcpkg install libnick libxmlpp boost-date-time
 
 %build
-export VCPKG_ROOT=%{_builddir}/.local/share/vcpkg
+export VCPKG_ROOT=%{_builddir}/vcpkg
 export VCPKG_DEFAULT_TRIPLET=x64-linux
 mkdir -p build
 cd build
