@@ -42,7 +42,6 @@ Download web video and audio.
 
 export VCPKG_ROOT=%{_builddir}/.local/share/vcpkg
 export VCPKG_DEFAULT_TRIPLET=x64-linux
-export VCPKG_FORCE_SYSTEM_BINARIES=1
 
 if [ ! -d "$VCPKG_ROOT" ]; then
     git clone https://github.com/microsoft/vcpkg.git $VCPKG_ROOT
@@ -54,6 +53,8 @@ fi
 $VCPKG_ROOT/vcpkg install libnick libxmlpp boost-date-time
 
 %build
+export VCPKG_ROOT=%{_builddir}/.local/share/vcpkg
+export VCPKG_DEFAULT_TRIPLET=x64-linux
 mkdir -p build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake
