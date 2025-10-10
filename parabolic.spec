@@ -30,6 +30,7 @@ BuildRequires:  automake
 BuildRequires:  libtool
 BuildRequires:  sqlcipher-devel
 BuildRequires:  gtk4-devel
+BuildRequires:  libadwaita-devel
 
 %description
 Download web video and audio.
