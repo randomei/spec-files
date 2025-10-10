@@ -29,6 +29,7 @@ BuildRequires:  autoconf-archive
 BuildRequires:  automake
 BuildRequires:  libtool
 BuildRequires:  sqlcipher-devel
+BuildRequires:  gtk4
 
 %description
 Download web video and audio.
